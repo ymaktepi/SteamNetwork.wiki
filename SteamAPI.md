@@ -44,4 +44,9 @@ Some data associated with a Steam account may be hidden if the user has their pr
       * The player's persona name (display name)
     * **avatar** 
       * The full URL of the player's 32x32px avatar. If the user hasn't configured an avatar, this will be the default ? avatar. 
-
+* WebAPI/**ResolveVanityURL**(key, vanityurl) [\[source\]](https://wiki.teamfortress.com/wiki/WebAPI/ResolveVanityURL)
+  * **Arguments**
+    * **key** Your Steam API Key.
+    * **vanityurl** The user's vanity URL that you would like to retrieve a steam ID for, e.g. <http://steamcommunity.com/id/gabelogannewell> would use "gabelogannewell"
+  * **Result data**  
+    * **steamid** The 64 bit Steam ID the vanity URL resolves to. Not returned on resolution failures.
