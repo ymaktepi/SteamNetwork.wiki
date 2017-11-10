@@ -11,8 +11,8 @@ Some arguments or outputs have been omitted for the sake of simplicity.
     * **format**
       * Output format. json (default), xml or vdf.
   * **Result data**
-    * **Array of friends**
-      * Steam ID of the friend
+    * **Array of friends** containing: 
+      * **steamid** of the friend
 * **GetOwnedGames**(steamid, format, appids_filter)
   * **Arguments**
     * **steamid**
