@@ -1,0 +1,32 @@
+# List of useful methods
+Theses methods are extracted from the [official documentation](https://developer.valvesoftware.com/wiki/Steam_Web_API#GetFriendList_.28v0001.29).  
+Some arguments or outputs have been omitted for the sake of simplicity.
+
+* **GetFriendList**(steamid, relationship, format)
+  * Arguments
+    * **steamid**
+      * 64 bit Steam ID to return friend list for.
+    * **relationship**
+      * Relationship filter. Possibles values: all, friend.
+    * **format**
+      * Output format. json (default), xml or vdf.
+  * Result data
+    * **Array of friends**
+      * Steam ID of the friend
+* **GetOwnedGames**(steamid, format, appids_filter)
+  * Arguments
+    * **steamid**
+      * The SteamID of the account.
+    * **format**
+      * Output format. json (default), xml or vdf.
+    * **appids_filter**
+      * we can optionally filter the list to a set of appids.
+  * Result data
+    * **game_count** 
+      * the total number of games the user owns
+    * A **games** array with the following contents
+      * **appid** Unique identifier for the game
+      * **name** The name of the game
+      * **playtime_2weeks** The total number of minutes played in the last 2 weeks
+      * **playtime_forever** The total number of minutes played "on record", since Steam began tracking total playtime in early 2009.
+
