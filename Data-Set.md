@@ -1,7 +1,7 @@
 ## Raw data table format
-| steamid | name | List of friends | List of games | game_count | avatar |
+| Steamid | Displayed Name | List of friends | Games/Playtime map | Game Count | avatar | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 76561198060445909 | NsK // TheGAzou | Gan, jojoLeBarjo | AoE 2, Portal | 2 | [url](https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/66/669154423b2ab7fe872240d53e79ff19b69f3b47_full.jpg) |
+| 76561198060445909 | NsK // TheGAzou | Gan, jojoLeBarjo | Doom/25h, Portal 2/26h, ... | 79 | [url](https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/66/669154423b2ab7fe872240d53e79ff19b69f3b47_full.jpg) |
 
 ## User Identification
 ### Most used Steam profile identification attributes
