@@ -13,6 +13,10 @@ Some arguments or outputs have been omitted for the sake of simplicity.
   * **Result data**
     * **Array of friends** containing: 
       * **steamid** of the friend
+    * **relationship**: 
+      * Relationship qualifier 
+    * **friend_since** containing: 
+      * Unix timestamp of the time when the relationship was created. 
 * **GetOwnedGames**(steamid, format, appids_filter)
   * **Arguments**
     * **steamid**
@@ -43,7 +47,9 @@ Some data associated with a Steam account may be hidden if the user has their pr
     * **personaname** 
       * The player's persona name (display name)
     * **avatar** 
-      * The full URL of the player's 32x32px avatar. If the user hasn't configured an avatar, this will be the default ? avatar. 
+      * The full URL of the player's 32x32px avatar. If the user hasn't configured an avatar, this will be the default ? avatar.
+    * **lastlogoff** 
+      * The last time the user was online, in unix time.
 * WebAPI/**ResolveVanityURL**(key, vanityurl) [\[source\]](https://wiki.teamfortress.com/wiki/WebAPI/ResolveVanityURL)
   * **Arguments**
     * **key** Your Steam API Key.
