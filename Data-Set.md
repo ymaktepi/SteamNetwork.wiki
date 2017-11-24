@@ -49,8 +49,10 @@ The user should be able to alter the visualization through the following filters
 * Click on a user to get details
 * click on a game to get details
 
-# Visualization Concepts
-## Chord diagram
+# Use Case
+## Global overview
+We want to have a global overview of the data set to gain an insight about the data set.
+
 ![Chord diagram](https://github.com/nichuguen/SteamNetwork/blob/master/Documentation/chord%20diagram.PNG?raw=true)  
 [Source](https://bost.ocks.org/mike/uberdata/)  
   
@@ -72,3 +74,12 @@ Links are colored blue when it is a link between users and in orange when it is 
   * The sickness of the links between users and between users and games is different
   * Nodes encodes two different data which may be hard to distinguish
   * The avatar is not displayed
+
+## Most Played game in game time
+We want to find the most played game among our friends relative to the game play time.
+The visualization of the data can be done with a bar graph. The abscise represents the games while the y-axis represents the hours played.
+
+## Most Played game ordered by number of player
+We want to find the most played game among our friends.
+The visualization of the data can be done with a bar graph. The abscise represents the games while the y-axis represents the number of people playing the game.
+
