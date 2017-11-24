@@ -56,3 +56,56 @@ Some data associated with a Steam account may be hidden if the user has their pr
     * **vanityurl** The user's vanity URL that you would like to retrieve a steam ID for, e.g. <http://steamcommunity.com/id/gabelogannewell> would use "gabelogannewell"
   * **Result data**  
     * **steamid** The 64 bit Steam ID the vanity URL resolves to. Not returned on resolution failures.
+
+# Implemented Routes
+
+## `/api/allinfos/<name>`
+
+Returns all infos linked to the user whose name is passed as parameter.
+
+### Parameters
+- `name` is either the 64-bits integer steam id or the name present in the user's profile custom-url 
+
+### Return value
+A json object having the following properties:
+- `status`: string
+  - `ok`: everything went as expected.
+  - `error`: an error occured. 
+- `error_message`: string
+  - Contains an error message
+- `user`: An User object
+- `friends`: A list of User objects
+- `games`: A list of Game objects
+
+# Objects
+## User
+Object describing an user.
+### Properties
+- `steam_id`: integer
+- `persona_name`: string, the user's dispay name
+- `profile_url`: string
+- `avatar`: string, url of the user's 184x184px profile picture
+- `persona_state`: integer, The user's current status.
+  - 0 - Offline
+  - 1 - Online 
+  - 2 - Busy
+  - 3 - Away 
+  - 4 - Snooze
+  - 5 - looking to trade
+  - 6 - looking to play
+- `last_logoff`: integer, last time the user was online, in unix time
+- `games`: list of simple game objects having the following properties:
+  - `app_id`: integer, the id of the game, referring to a game object
+  - `playtime_2_weeks`: integer, number of minutes the user played this game in the last two weeks
+  - `playtime_total`: integer, number of minutes the user played this game since 2009 (begging of the game time record by steam)
+- There are also private data that are not yet used.
+
+
+
+## Game
+Object describing a game.
+### Properties
+- `app_id`: integer, id of the game
+- `name`: string, name of the game
+- `img_icon_url`: url of the game's icon
+- `img_logo_url`: url of the game's logo
